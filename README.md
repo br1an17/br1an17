@@ -26,7 +26,7 @@
 
 - 💳 **[Digital ARS](https://digital-ars.vercel.app/)** — Billetera virtual completa desarrollada con backend en **.NET / C#** y desplegada en **Vercel**.
 - 🏆 **[NABIJASH](https://nabijash.vercel.app/)** — Proyecto full-stack galardonado como el mejor de la cohorte 31 en Soy Henry (2023).
-- 🛍️ **tiendITa** — Aplicación web de comercio electrónico desarrollada con React, Vite y desplegada en Netlify.
+- 🛍️ **[tiendITa](https://tiendiita.netlify.app/)** — Aplicación web de comercio electrónico desarrollada con React, Vite y desplegada en Netlify.
 - 📝 **App de Notas Full Stack** — Sistema CRUD moderno construido con React, TypeScript, Express.js y TypeORM.
 
 ---
